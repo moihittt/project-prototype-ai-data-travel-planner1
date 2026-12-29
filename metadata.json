@@ -1,0 +1,6 @@
+{
+  "name": "AI Data Travel Planner",
+  "description": "Data-driven Indian trekking and travel planning platform combining curated trek packages, transport and stay comparisons, mathematical INR budget analytics, and Gemini-powered itinerary generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
